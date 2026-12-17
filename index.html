@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="A delicious creamy garlic chicken pasta recipe with adjustable servings.">
+
+    <title>Creamy Garlic Chicken Pasta | The Recipe Table</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header class="site-header">
+        <a href="#" class="logo" aria-label="The Recipe Table home">
+            The Recipe Table<span>.</span>
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="#recipe">Recipes</a>
+            <a href="#ingredients">Ingredients</a>
+            <a href="#method">Instructions</a>
+        </nav>
+    </header>
+
+
+    <main id="recipe">
+
+        <!-- Recipe Introduction -->
+        <section class="recipe-hero" aria-labelledby="recipe-title">
+
+            <p class="eyebrow">COMFORT FOOD · EASY DINNER</p>
+
+            <h1 id="recipe-title">
+                Creamy Garlic<br>
+                Chicken Pasta
+            </h1>
+
+            <p class="recipe-description">
+                A comforting pasta dish with tender chicken,
+                fresh garlic and a rich, creamy sauce.
+                Perfect for sharing with family and friends.
+            </p>
+
+            <div class="recipe-image">
+                <img
+                    src="images/chicken-pasta.jpg"
+                    alt="Creamy garlic chicken pasta served in a bowl"
+                >
+            </div>
+
+        </section>
+
+
+        <!-- Recipe Information -->
+        <section class="recipe-information" aria-label="Recipe information">
+
+            <div class="info-item">
+                <span class="info-label">PREPARATION</span>
+                <strong>15 min</strong>
+            </div>
+
+            <div class="info-item">
+                <span class="info-label">COOKING</span>
+                <strong>25 min</strong>
+            </div>
+
+            <div class="info-item">
+                <span class="info-label">DIFFICULTY</span>
+                <strong>Easy</strong>
+            </div>
+
+        </section>
+
+
+        <!-- Serving Adjustment -->
+        <section class="serving-section" aria-labelledby="serving-heading">
+
+            <div>
+                <p class="eyebrow">MAKE IT YOUR SIZE</p>
+                <h2 id="serving-heading">Adjust your servings</h2>
+                <p>Ingredient quantities update automatically.</p>
+            </div>
+
+            <div class="serving-control">
+
+                <button
+                    type="button"
+                    id="decrease-servings"
+                    aria-label="Decrease servings"
+                >
+                    −
+                </button>
+
+                <output
+                    id="serving-count"
+                    aria-live="off"
+                    aria-label="Number of servings"
+                >2</output>
+
+                <button
+                    type="button"
+                    id="increase-servings"
+                    aria-label="Increase servings"
+                >
+                    +
+                </button>
+
+            </div>
+
+            <p id="serving-announcement"
+               class="visually-hidden"
+               role="status"
+               aria-live="polite"
+               aria-atomic="true">
+            </p>
+
+        </section>
+
+
+        <!-- Mobile Section Navigation -->
+        <nav class="recipe-section-navigation"
+             aria-label="Recipe sections">
+
+            <button
+                type="button"
+                class="section-tab active"
+                data-panel-switch="ingredients"
+                aria-pressed="true"
+            >
+                Ingredients
+            </button>
+
+            <button
+                type="button"
+                class="section-tab"
+                data-panel-switch="method"
+                aria-pressed="false"
+            >
+                Cooking Method
+            </button>
+
+        </nav>
+
+
+        <!-- Recipe Content -->
+        <div class="recipe-content">
+
+            <!-- Ingredients -->
+            <section
+                id="ingredients"
+                class="recipe-panel ingredients-panel"
+                aria-labelledby="ingredients-heading"
+            >
+
+                <p class="eyebrow">WHAT YOU NEED</p>
+
+                <h2 id="ingredients-heading">Ingredients</h2>
+
+                <p class="section-description">
+                    Everything you need to create this delicious dish.
+                </p>
+
+                <ul class="ingredient-list">
+
+                    <li>
+                        <span>Pasta</span>
+                        <strong data-base="200" data-unit="g">200 g</strong>
+                    </li>
+
+                    <li>
+                        <span>Chicken breast</span>
+                        <strong data-base="300" data-unit="g">300 g</strong>
+                    </li>
+
+                    <li>
+                        <span>Fresh cream</span>
+                        <strong data-base="200" data-unit="ml">200 ml</strong>
+                    </li>
+
+                    <li>
+                        <span>Garlic cloves</span>
+                        <strong data-base="2" data-unit="cloves">2 cloves</strong>
+                    </li>
+
+                    <li>
+                        <span>Butter</span>
+                        <strong data-base="30" data-unit="g">30 g</strong>
+                    </li>
+
+                    <li>
+                        <span>Parmesan cheese</span>
+                        <strong data-base="40" data-unit="g">40 g</strong>
+                    </li>
+
+                    <li>
+                        <span>Salt</span>
+                        <strong data-base="0.5" data-unit="tsp">0.5 tsp</strong>
+                    </li>
+
+                    <li>
+                        <span>Black pepper</span>
+                        <strong data-base="0.25" data-unit="tsp">0.25 tsp</strong>
+                    </li>
+
+                </ul>
+
+            </section>
+
+
+            <!-- Cooking Method -->
+            <section
+                id="method"
+                class="recipe-panel method-panel"
+                aria-labelledby="method-heading"
+            >
+
+                <p class="eyebrow">LET'S START COOKING</p>
+
+                <h2 id="method-heading">Cooking Method</h2>
+
+                <p class="section-description">
+                    Follow these simple steps to prepare your pasta.
+                </p>
+
+                <ol class="method-list">
+
+                    <li>
+                        <h3>Cook the pasta</h3>
+                        <p>
+                            Bring a pot of salted water to a boil.
+                            Add the pasta and cook according to
+                            the package instructions until tender.
+                        </p>
+                    </li>
+
+                    <li>
+                        <h3>Prepare the chicken</h3>
+                        <p>
+                            Cut the chicken breast into small pieces.
+                            Season with salt and black pepper.
+                            Cook in a pan until golden and fully cooked.
+                        </p>
+                    </li>
+
+                    <li>
+                        <h3>Make the creamy sauce</h3>
+                        <p>
+                            Melt the butter in the same pan.
+                            Add minced garlic and cook briefly.
+                            Pour in the fresh cream and stir gently.
+                        </p>
+                    </li>
+
+                    <li>
+                        <h3>Combine everything</h3>
+                        <p>
+                            Add the cooked pasta and chicken
+                            to the creamy sauce. Mix until
+                            everything is well coated.
+                        </p>
+                    </li>
+
+                    <li>
+                        <h3>Serve and enjoy</h3>
+                        <p>
+                            Add grated Parmesan cheese.
+                            Serve warm and enjoy your homemade
+                            creamy garlic chicken pasta!
+                        </p>
+                    </li>
+
+                </ol>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- Website Footer -->
+    <footer class="site-footer">
+        <p>Made with love and a little garlic.</p>
+        <p>© 2026 The Recipe Table</p>
+    </footer>
+
+</body>
+</html>
